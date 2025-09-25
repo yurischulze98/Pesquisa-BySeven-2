@@ -1,0 +1,78 @@
+<style>
+    body {
+        background-image: url('file:///C:/Documentos%20Yuri/Codigos/matrix.png');
+        background-size: cover;
+        background-position: center;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .search-container {
+        display: flex;
+        justify-content: space-between; /* Organiza lado a lado */
+        gap: 40px;
+        width: 100%;
+        max-width: 1000px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 15px;
+        width: 100%;
+        max-width: 450px;
+        flex-grow: 1; /* Faz o formulário crescer, ocupando mais espaço */
+    }
+
+    .recent-tickets {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-top: 30px;
+        flex-grow: 1; /* Faz a lista de tickets crescer */
+    }
+
+    .ticket-item {
+        font-size: 1rem;
+        color: #00FF41;
+    }
+
+    /* Ajuste no footer */
+    footer {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: #000000;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        gap: 12px;
+    }
+</style>
+
+<div class="search-container">
+    <form id="ticketForm">
+        <textarea id="ticketIds" required></textarea>
+        <button type="submit">Pesquisa</button>
+    </form>
+
+    <div class="recent-tickets" id="recentTickets">
+        <h3>Últimos Chamados Pesquisados</h3>
+        <ul id="ticketList"></ul>
+    </div>
+</div>
